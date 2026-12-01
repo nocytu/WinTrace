@@ -1,0 +1,5 @@
+<Events>
+<Event><System><EventID>11</EventID><EventRecordID>20</EventRecordID><TimeCreated SystemTime="2026-01-01T10:00:00Z"/></System><EventData><Data Name="ProcessId">1234</Data><Data Name="TargetFilename">C:\Temp\sample.bin</Data></EventData></Event>
+<Event><System><EventID>3</EventID><EventRecordID>21</EventRecordID></System><EventData><Data Name="ProcessId">555</Data></EventData></Event>
+</Events>
+
